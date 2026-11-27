@@ -1,0 +1,12 @@
+# Fichiers exécutables
+librairie
+*.exe
+
+# Fichiers objets
+*.o
+
+# Fichiers de données
+*.dat
+
+# Fichiers temporaires
+*.tmp
